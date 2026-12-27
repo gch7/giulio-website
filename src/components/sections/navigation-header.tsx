@@ -12,6 +12,9 @@ import { LanguageSwitcher, LanguageSwitcherMobile } from '@/components/language-
 import { useParams } from 'next/navigation';
 import { getLocalizedHref } from '@/lib/utils';
 
+// Il portale degli abbonati. Chi non ha un abbonamento lì trova «Iscriviti», che riporta alla pagina dei piani.
+const PORTALE_URL = 'https://app.gammacap.ch/accedi';
+
 interface NavigationHeaderProps {
   siteSettings?: SiteSettings | null;
   uiStrings?: UIStrings | null;
@@ -26,6 +29,7 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
   const ctaRef = useRef<HTMLDivElement>(null);
   const params = useParams();
   const locale = params?.locale as string;
+  const testoAccedi = locale === 'en' ? 'Log in' : 'Accedi';
 
   // Use CMS data or return null/skeleton if critical data is missing
   const siteName = siteSettings?.siteName;
@@ -143,6 +147,12 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
             {navCTA && (
               <div ref={ctaRef} className="hidden lg:flex items-center ml-6 gap-5">
                 <div className="w-px h-5 bg-[#E5E7EB]" />
+                <a
+                  href={PORTALE_URL}
+                  className="rounded-md border border-[#D1D5DB] px-5 py-2.5 text-[13px] font-semibold text-[#0A1A2F] hover:border-[#2563EB] hover:text-[#2563EB] transition-colors"
+                >
+                  {testoAccedi}
+                </a>
                 <Link
                   href={getLocalizedHref(navCTA.href, locale)}
                   className="bg-[#2563EB] text-white px-5 py-2.5 rounded-md text-[13px] font-semibold hover:bg-[#1E3A8A] transition-colors"
@@ -188,6 +198,25 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
                   </Link>
                 </div>
               ))}
+            </div>
+
+            {/* Accesso al portale e iscrizione */}
+            <div className="mt-8 grid grid-cols-2 gap-3">
+              <a
+                href={PORTALE_URL}
+                className="flex min-h-12 items-center justify-center rounded-md border border-[#D1D5DB] px-4 text-[15px] font-semibold text-[#0A1A2F] active:border-[#2563EB]"
+              >
+                {testoAccedi}
+              </a>
+              {navCTA && (
+                <Link
+                  href={getLocalizedHref(navCTA.href, locale)}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="flex min-h-12 items-center justify-center rounded-md bg-[#2563EB] px-4 text-[15px] font-semibold text-white active:bg-[#1E3A8A]"
+                >
+                  {navCTA.text}
+                </Link>
+              )}
             </div>
 
             {/* Language Switcher - Mobile */}
