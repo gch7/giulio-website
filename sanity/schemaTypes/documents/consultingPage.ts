@@ -155,13 +155,13 @@ export default defineType({
                         name: 'iconGradient',
                         title: 'Icon Gradient Class',
                         type: 'string',
-                        initialValue: 'from-[#2563EB] to-[#1E3A8A]',
+                        initialValue: 'from-[#1133FF] to-[#0825B4]',
                     }),
                     defineField({
                         name: 'shadowColor',
                         title: 'Shadow Color Class',
                         type: 'string',
-                        initialValue: '[#2563EB]/20',
+                        initialValue: '[#1133FF]/20',
                     }),
                     defineField({
                         name: 'features',

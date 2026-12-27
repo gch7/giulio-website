@@ -32,7 +32,7 @@ export function LanguageSwitcher() {
             href={switchLocale(locale)}
             onClick={() => handleLocaleChange(locale)}
             className={`px-1 py-0.5 rounded transition-colors ${currentLocale === locale
-                ? 'text-[#2563EB] font-semibold'
+                ? 'text-[#1133FF] font-semibold'
                 : 'text-[#6B7280] hover:text-[#111827]'
               }`}
           >
@@ -69,8 +69,8 @@ export function LanguageSwitcherMobile() {
           href={switchLocale(locale)}
           onClick={() => handleLocaleChange(locale)}
           className={`px-4 py-2 rounded-lg text-[15px] font-medium transition-colors ${currentLocale === locale
-              ? 'bg-[#2563EB]/10 text-[#2563EB] border border-[#2563EB]/20'
-              : 'bg-white text-[#6B7280] border border-[#E5E7EB] hover:border-[#2563EB]/30 hover:text-[#111827]'
+              ? 'bg-[#1133FF]/10 text-[#1133FF] border border-[#1133FF]/20'
+              : 'bg-white text-[#6B7280] border border-[#E5E7EB] hover:border-[#1133FF]/30 hover:text-[#111827]'
             }`}
         >
           {locale.toUpperCase()}

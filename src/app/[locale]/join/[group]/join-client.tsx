@@ -60,14 +60,14 @@ export default function JoinClient({ locale, group }: JoinClientProps) {
       <main className="flex-1 flex items-center justify-center px-6 py-16">
         <div ref={heroRef} className="max-w-xl w-full text-center">
           {/* Badge */}
-          <div className="hero-animate inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#2563EB]/20 border border-[#2563EB]/30 text-[#60A5FA] text-[11px] font-bold uppercase tracking-wider mb-8">
+          <div className="hero-animate inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1133FF]/20 border border-[#1133FF]/30 text-[#88A7FD] text-[11px] font-bold uppercase tracking-wider mb-8">
             {t.badge}
           </div>
 
           {/* Title */}
           <h1 className="hero-animate text-4xl md:text-5xl font-display font-semibold tracking-tight text-white mb-4">
             {t.title}
-            <span className="block text-[#2563EB]">{t.titleHighlight}</span>
+            <span className="block text-[#1133FF]">{t.titleHighlight}</span>
           </h1>
 
           {/* Description */}
@@ -98,8 +98,8 @@ export default function JoinClient({ locale, group }: JoinClientProps) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {steps.map((step, index) => (
               <div key={index} className="step-item flex flex-col items-center text-center p-6">
-                <div className="w-12 h-12 rounded-full bg-[#2563EB]/20 flex items-center justify-center mb-4">
-                  <step.icon className="w-6 h-6 text-[#60A5FA]" />
+                <div className="w-12 h-12 rounded-full bg-[#1133FF]/20 flex items-center justify-center mb-4">
+                  <step.icon className="w-6 h-6 text-[#88A7FD]" />
                 </div>
                 <div className="text-[11px] font-bold text-[#6B7280] uppercase tracking-wider mb-2">
                   Step {index + 1}

@@ -240,13 +240,13 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
       : {};
 
     // Default classes for fallback
-    const iconClass = accentColor ? "w-6 h-6" : "w-6 h-6 text-[#2563EB]";
+    const iconClass = accentColor ? "w-6 h-6" : "w-6 h-6 text-[#1133FF]";
     const bgClass = accentColor
       ? "w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300"
-      : "w-12 h-12 bg-gradient-to-br from-[#2563EB]/10 to-[#2563EB]/5 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300";
+      : "w-12 h-12 bg-gradient-to-br from-[#1133FF]/10 to-[#1133FF]/5 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300";
 
     return (
-      <div className="feature-card group bg-white rounded-2xl p-6 border border-[#E5E7EB] hover:border-[#2563EB]/30 hover:shadow-lg hover:shadow-[#2563EB]/5 transition-all duration-300">
+      <div className="feature-card group bg-white rounded-2xl p-6 border border-[#E5E7EB] hover:border-[#1133FF]/30 hover:shadow-lg hover:shadow-[#1133FF]/5 transition-all duration-300">
         <div className={bgClass} style={bgStyle}>
           <IconComponent className={iconClass} style={iconStyle} />
         </div>
@@ -265,8 +265,8 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
     highlight,
     features,
     bgAlt = false,
-    iconGradient = "from-[#2563EB] to-[#1E3A8A]",
-    shadowColor = "shadow-[#2563EB]/20"
+    iconGradient = "from-[#1133FF] to-[#0825B4]",
+    shadowColor = "shadow-[#1133FF]/20"
   }: {
     id: string;
     icon?: string | React.ElementType;
@@ -317,8 +317,8 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
                   {!accentColor && (
                     <style jsx>{`
                        .highlight-box-default {
-                         background: linear-gradient(to right, rgba(37, 99, 235, 0.05), transparent);
-                         border-left-color: #2563EB;
+                         background: linear-gradient(to right, rgba(17, 51, 255, 0.05), transparent);
+                         border-left-color: #1133FF;
                        }
                      `}</style>
                   )}
@@ -326,7 +326,7 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
                   <div className={`flex items-start gap-3 ${!accentColor ? "highlight-box-default" : ""}`} style={{ borderColor: accentColor }}>
                     <CheckCircle2
                       className="w-5 h-5 mt-0.5 flex-shrink-0"
-                      style={{ color: accentColor || '#2563EB' }}
+                      style={{ color: accentColor || '#1133FF' }}
                     />
                     <p className="text-[15px] text-[#111827] font-medium leading-relaxed">
                       {highlight}
@@ -345,19 +345,19 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
                             ))}
                           </div>
                         ) : (
-                          <div className={`aspect-[4/3] rounded-2xl flex items-center justify-center relative overflow-hidden ${bgAlt ? 'bg-gradient-to-br from-[#EFF6FF] to-[#F0F7FF] border border-[#DBEAFE]' : 'bg-gradient-to-br from-[#F8F9FB] to-white border border-[#E5E7EB]'}`}>
-                            <div className="absolute inset-0 opacity-[0.035]" style={{ backgroundImage: 'radial-gradient(circle, #2563EB 1px, transparent 0)', backgroundSize: '32px 32px' }} />
-                            <div className="absolute top-5 right-5 w-20 h-20 rounded-full border border-[#2563EB]/10 bg-[#2563EB]/5" />
-                            <div className="absolute bottom-5 left-5 w-12 h-12 rounded-full border border-[#2563EB]/10 bg-[#2563EB]/5" />
-                            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full bg-[#2563EB]/5" />
+                          <div className={`aspect-[4/3] rounded-2xl flex items-center justify-center relative overflow-hidden ${bgAlt ? 'bg-gradient-to-br from-[#EEF2FF] to-[#F2F5FF] border border-[#DCE4FE]' : 'bg-gradient-to-br from-[#F8F9FB] to-white border border-[#E5E7EB]'}`}>
+                            <div className="absolute inset-0 opacity-[0.035]" style={{ backgroundImage: 'radial-gradient(circle, #1133FF 1px, transparent 0)', backgroundSize: '32px 32px' }} />
+                            <div className="absolute top-5 right-5 w-20 h-20 rounded-full border border-[#1133FF]/10 bg-[#1133FF]/5" />
+                            <div className="absolute bottom-5 left-5 w-12 h-12 rounded-full border border-[#1133FF]/10 bg-[#1133FF]/5" />
+                            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full bg-[#1133FF]/5" />
                             <div className="relative z-10 flex flex-col items-center gap-5">
-                              <div className="w-24 h-24 rounded-3xl bg-white shadow-xl shadow-[#2563EB]/10 border border-[#E5E7EB]/80 flex items-center justify-center">
-                                <Icon className="w-12 h-12 text-[#2563EB]" />
+                              <div className="w-24 h-24 rounded-3xl bg-white shadow-xl shadow-[#1133FF]/10 border border-[#E5E7EB]/80 flex items-center justify-center">
+                                <Icon className="w-12 h-12 text-[#1133FF]" />
                               </div>
                               <div className="flex gap-2 items-center">
-                                <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/25" />
-                                <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/60" />
-                                <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/25" />
+                                <div className="w-1.5 h-1.5 rounded-full bg-[#1133FF]/25" />
+                                <div className="w-1.5 h-1.5 rounded-full bg-[#1133FF]/60" />
+                                <div className="w-1.5 h-1.5 rounded-full bg-[#1133FF]/25" />
                               </div>
                             </div>
                           </div>
@@ -383,14 +383,14 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
           </div>
 
           {/* Gradient Orbs */}
-          <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-[#2563EB]/10 rounded-full blur-[120px] pointer-events-none"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-[300px] h-[300px] bg-[#2563EB]/5 rounded-full blur-[100px] pointer-events-none"></div>
+          <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-[#1133FF]/10 rounded-full blur-[120px] pointer-events-none"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-[300px] h-[300px] bg-[#1133FF]/5 rounded-full blur-[100px] pointer-events-none"></div>
 
           <div className="max-w-[1200px] mx-auto text-center relative z-10">
             {heroBadge && (
-              <div className="hero-badge inline-flex items-center gap-2 px-4 py-2 bg-[#2563EB]/20 border border-[#2563EB]/30 rounded-full mb-8">
-                <span className="w-2 h-2 bg-[#2563EB] rounded-full animate-pulse"></span>
-                <span className="text-[13px] font-medium text-[#2563EB] tracking-wide uppercase">{heroBadge}</span>
+              <div className="hero-badge inline-flex items-center gap-2 px-4 py-2 bg-[#1133FF]/20 border border-[#1133FF]/30 rounded-full mb-8">
+                <span className="w-2 h-2 bg-[#1133FF] rounded-full animate-pulse"></span>
+                <span className="text-[13px] font-medium text-[#1133FF] tracking-wide uppercase">{heroBadge}</span>
               </div>
             )}
 
@@ -417,7 +417,7 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
             {exploreServicesLabel && (
               <button
                 onClick={() => scrollToSection('service-nav')}
-                className="hero-scroll-indicator inline-flex flex-col items-center gap-2 text-[#9CA3AF] hover:text-[#2563EB] transition-colors cursor-pointer"
+                className="hero-scroll-indicator inline-flex flex-col items-center gap-2 text-[#9CA3AF] hover:text-[#1133FF] transition-colors cursor-pointer"
               >
                 <span className="text-[13px] font-medium">{exploreServicesLabel}</span>
                 <ChevronDown className="w-5 h-5 animate-bounce" />
@@ -441,17 +441,17 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
                     key={item.id}
                     onClick={() => scrollToSection(item.id)}
                     className={`group flex flex-col items-center gap-3 p-5 rounded-2xl border transition-all duration-300 text-center ${activeSection === item.id
-                      ? 'bg-[#2563EB] border-[#2563EB] shadow-lg shadow-[#2563EB]/20'
-                      : 'bg-white border-[#E5E7EB] hover:border-[#2563EB]/30 hover:shadow-md'
+                      ? 'bg-[#1133FF] border-[#1133FF] shadow-lg shadow-[#1133FF]/20'
+                      : 'bg-white border-[#E5E7EB] hover:border-[#1133FF]/30 hover:shadow-md'
                       }`}
                   >
                     <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-300 ${activeSection === item.id
                       ? 'bg-white/20'
-                      : 'bg-[#F8F9FB] group-hover:bg-[#2563EB]/10'
+                      : 'bg-[#F8F9FB] group-hover:bg-[#1133FF]/10'
                       }`}>
                       <IconComponent className={`w-6 h-6 transition-colors ${activeSection === item.id
                         ? 'text-white'
-                        : 'text-[#6B7280] group-hover:text-[#2563EB]'
+                        : 'text-[#6B7280] group-hover:text-[#1133FF]'
                         }`} />
                     </div>
                     <h3 className={`text-[13px] font-semibold leading-tight transition-colors ${activeSection === item.id
@@ -494,7 +494,7 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
           </div>
 
           {/* Gradient Orb */}
-          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#2563EB]/10 rounded-full blur-[120px] pointer-events-none"></div>
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#1133FF]/10 rounded-full blur-[120px] pointer-events-none"></div>
 
           <div className="max-w-[800px] mx-auto text-center relative z-10">
             {readyToStartBadge && (
@@ -512,7 +512,7 @@ export default function QuantStudioPageClient({ pageData, siteSettings, uiString
             {ctaButtonHref && ctaButtonText && (
               <Link
                 href={getLocalizedHref(ctaButtonHref, locale)}
-                className="inline-flex items-center gap-3 bg-[#2563EB] text-white px-8 py-4 rounded-xl text-[15px] font-semibold hover:bg-[#1E3A8A] transition-all duration-300 group shadow-lg shadow-[#2563EB]/20"
+                className="inline-flex items-center gap-3 bg-[#1133FF] text-white px-8 py-4 rounded-xl text-[15px] font-semibold hover:bg-[#0825B4] transition-all duration-300 group shadow-lg shadow-[#1133FF]/20"
               >
                 {ctaButtonText}
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

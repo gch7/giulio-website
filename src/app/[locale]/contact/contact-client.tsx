@@ -213,7 +213,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
         <section ref={heroRef} className="w-full bg-[#fafafa] pt-20 pb-10 md:pt-32 md:pb-16 px-6 md:px-12">
           <div className="max-w-[900px] mx-auto text-center">
             <h1 className="hero-animate text-[36px] md:text-[48px] lg:text-[56px] font-display font-medium tracking-[-0.03em] leading-[1.1] mb-6 text-[#111827]">
-              {parsedTitle.before}<span className="text-[#2563EB]">{parsedTitle.brand}</span>{parsedTitle.after}
+              {parsedTitle.before}<span className="text-[#1133FF]">{parsedTitle.brand}</span>{parsedTitle.after}
             </h1>
             <p className="hero-animate text-[17px] md:text-[19px] text-[#6B7280] font-normal leading-relaxed max-w-[700px] mx-auto">
               {heroDescription}
@@ -233,9 +233,9 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
               {introDescription}
             </p>
             <div className="intro-animate inline-flex items-center gap-3 px-5 py-3 bg-white border border-[#E5E7EB] rounded-lg">
-              <Mail className="w-5 h-5 text-[#2563EB]" />
+              <Mail className="w-5 h-5 text-[#1133FF]" />
               <span className="text-[15px] text-[#374151]">{introEmailLabel}</span>
-              <a href={`mailto:${introEmail}`} className="text-[15px] text-[#2563EB] font-medium hover:underline">
+              <a href={`mailto:${introEmail}`} className="text-[15px] text-[#1133FF] font-medium hover:underline">
                 {introEmail}
               </a>
             </div>
@@ -254,11 +254,11 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
               </div>
 
               {submitStatus === 'success' && (
-                <div className="mb-6 p-4 bg-[#2563EB]/10 border border-[#2563EB]/20 rounded-lg flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-[#2563EB] flex-shrink-0 mt-0.5" />
+                <div className="mb-6 p-4 bg-[#1133FF]/10 border border-[#1133FF]/20 rounded-lg flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-[#1133FF] flex-shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-[14px] font-medium text-[#2563EB]">{successTitle}</p>
-                    <p className="text-[13px] text-[#2563EB]/80">{successMessage}</p>
+                    <p className="text-[14px] font-medium text-[#1133FF]">{successTitle}</p>
+                    <p className="text-[13px] text-[#1133FF]/80">{successMessage}</p>
                   </div>
                 </div>
               )}
@@ -287,7 +287,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                       setFormData({ ...formData, name: e.target.value });
                       if (errors.name) setErrors({ ...errors, name: '' });
                     }}
-                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all ${errors.name ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
+                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#1133FF]/30 focus:border-[#1133FF] transition-all ${errors.name ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
                     placeholder={formNamePlaceholder}
                   />
                   {errors.name && <p className="mt-1 text-xs text-red-500">{errors.name}</p>}
@@ -306,7 +306,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                       setFormData({ ...formData, email: e.target.value });
                       if (errors.email) setErrors({ ...errors, email: '' });
                     }}
-                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all ${errors.email ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
+                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#1133FF]/30 focus:border-[#1133FF] transition-all ${errors.email ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
                     placeholder={formEmailPlaceholder}
                   />
                   {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
@@ -325,7 +325,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                       setFormData({ ...formData, country: e.target.value });
                       if (errors.country) setErrors({ ...errors, country: '' });
                     }}
-                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all ${errors.country ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
+                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#1133FF]/30 focus:border-[#1133FF] transition-all ${errors.country ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
                     placeholder={formCountryPlaceholder}
                   />
                   {errors.country && <p className="mt-1 text-xs text-red-500">{errors.country}</p>}
@@ -340,7 +340,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                     type="button"
                     onClick={() => setIsDropdownOpen(!isDropdownOpen)}
                     className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-left flex items-center justify-between transition-all ${isDropdownOpen
-                      ? 'border-[#2563EB] ring-2 ring-[#2563EB]/30'
+                      ? 'border-[#1133FF] ring-2 ring-[#1133FF]/30'
                       : errors.areaOfInterest ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB] hover:border-[#9CA3AF]'
                       } ${formData.areaOfInterest ? 'text-[#111827]' : 'text-[#9CA3AF]'}`}
                   >
@@ -359,7 +359,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                             setIsDropdownOpen(false);
                           }}
                           className={`w-full px-4 py-2.5 text-[14px] text-left transition-colors ${formData.areaOfInterest === option.value
-                            ? 'bg-[#2563EB]/10 text-[#2563EB]'
+                            ? 'bg-[#1133FF]/10 text-[#1133FF]'
                             : 'text-[#6B7280] hover:bg-[#F8F9FB] hover:text-[#111827]'
                             }`}
                         >
@@ -385,7 +385,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                       if (errors.message) setErrors({ ...errors, message: '' });
                     }}
                     rows={5}
-                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all resize-none ${errors.message ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
+                    className={`w-full px-4 py-3 border rounded-lg bg-[#F8F9FB] text-[14px] text-[#111827] placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#1133FF]/30 focus:border-[#1133FF] transition-all resize-none ${errors.message ? 'border-red-500 bg-red-50' : 'border-[#E5E7EB]'}`}
                     placeholder={formMessagePlaceholder}
                   />
                   {errors.message && <p className="mt-1 text-xs text-red-500">{errors.message}</p>}
@@ -395,7 +395,7 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                 <button
                   type="submit"
                   disabled={isSubmitting || !formData.areaOfInterest}
-                  className="form-field w-full bg-[#2563EB] text-white py-3.5 rounded-lg text-[15px] font-semibold hover:bg-[#1E3A8A] transition-all mt-2 inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed shadow-sm hover:shadow-md"
+                  className="form-field w-full bg-[#1133FF] text-white py-3.5 rounded-lg text-[15px] font-semibold hover:bg-[#0825B4] transition-all mt-2 inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed shadow-sm hover:shadow-md"
                 >
                   {isSubmitting ? (
                     <>
@@ -428,8 +428,8 @@ export default function ContactPageClient({ pageData, siteSettings, uiStrings }:
                     key={index}
                     className="expectation-item flex items-start gap-4 p-4 bg-white border border-[#E5E7EB] rounded-lg"
                   >
-                    <div className="w-9 h-9 bg-[#2563EB]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <IconComponent className="w-4 h-4 text-[#2563EB]" />
+                    <div className="w-9 h-9 bg-[#1133FF]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <IconComponent className="w-4 h-4 text-[#1133FF]" />
                     </div>
                     <p className="text-[15px] text-[#52525b] leading-relaxed pt-1.5">
                       {item.text}

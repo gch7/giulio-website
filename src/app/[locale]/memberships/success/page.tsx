@@ -36,7 +36,7 @@ export default async function SuccessPage({ params }: PageProps) {
       <main className="flex items-center justify-center min-h-[80vh] px-6">
         <Suspense fallback={
           <div className="flex flex-col items-center gap-4">
-            <Loader2 className="w-12 h-12 text-[#2563EB] animate-spin" />
+            <Loader2 className="w-12 h-12 text-[#1133FF] animate-spin" />
             <p className="text-[#6B7280]">{uiStrings?.systemLoading ?? ''}</p>
           </div>
         }>

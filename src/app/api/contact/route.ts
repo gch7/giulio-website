@@ -36,13 +36,13 @@ export async function POST(request: Request) {
       subject: subjectLine,
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
-          <div style="border-bottom: 2px solid #2563EB; padding-bottom: 20px; margin-bottom: 20px;">
+          <div style="border-bottom: 2px solid #1133FF; padding-bottom: 20px; margin-bottom: 20px;">
             <h1 style="color: #111827; font-size: 24px; margin: 0;">New Contact Request</h1>
           </div>
           
           <div style="background: #F8F9FB; border-radius: 8px; padding: 20px; margin-bottom: 20px;">
             <p style="margin: 0 0 12px 0;"><strong>Full Name:</strong> ${name}</p>
-            <p style="margin: 0 0 12px 0;"><strong>Email:</strong> <a href="mailto:${email}" style="color: #2563EB;">${email}</a></p>
+            <p style="margin: 0 0 12px 0;"><strong>Email:</strong> <a href="mailto:${email}" style="color: #1133FF;">${email}</a></p>
             <p style="margin: 0 0 12px 0;"><strong>Country of Residence:</strong> ${country}</p>
             <p style="margin: 0;"><strong>Area of Interest:</strong> ${areaLabel}</p>
           </div>

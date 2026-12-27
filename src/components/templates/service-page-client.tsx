@@ -84,9 +84,9 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                 {/* Hero */}
                 <section ref={heroRef} className="w-full bg-[#fafafa] py-16 md:py-24 px-6 md:px-12">
                     <div className="max-w-[1200px] mx-auto text-center">
-                        <div ref={badgeRef} className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#2563EB]/10 border border-[#2563EB]/20 rounded-full mb-8">
-                            <TrendingUp className="w-4 h-4 text-[#2563EB]" />
-                            <span className="text-[12px] font-medium text-[#2563EB] tracking-wide uppercase">{heroBadge}</span>
+                        <div ref={badgeRef} className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#1133FF]/10 border border-[#1133FF]/20 rounded-full mb-8">
+                            <TrendingUp className="w-4 h-4 text-[#1133FF]" />
+                            <span className="text-[12px] font-medium text-[#1133FF] tracking-wide uppercase">{heroBadge}</span>
                         </div>
                         <h1 ref={titleRef} className="text-[36px] md:text-[48px] font-display font-medium tracking-[-0.03em] leading-[1.1] mb-6 text-[#111827]">
                             {heroTitle}
@@ -102,7 +102,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                         </p>
                         <Link
                             href={heroCtaLink}
-                            className="inline-flex items-center gap-2 bg-[#0A1A2F] text-white px-7 py-3.5 rounded-xl text-[14px] font-semibold hover:bg-[#1E3A8A] transition-colors"
+                            className="inline-flex items-center gap-2 bg-[#0A1A2F] text-white px-7 py-3.5 rounded-xl text-[14px] font-semibold hover:bg-[#0825B4] transition-colors"
                         >
                             {heroCtaText}
                             <ArrowUpRight className="w-4 h-4" />
@@ -126,7 +126,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                                                 <h2 className="text-[36px] md:text-[48px] font-display font-medium mb-6 leading-tight">
                                                     {service.title}
                                                 </h2>
-                                                <div className="w-20 h-1 bg-[#2563EB] mb-8" />
+                                                <div className="w-20 h-1 bg-[#1133FF] mb-8" />
                                                 <p className="text-[18px] text-gray-300 leading-relaxed mb-8 whitespace-pre-wrap">
                                                     {service.description}
                                                 </p>
@@ -135,7 +135,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
                                                         {service.features.map((feature, i) => (
                                                             <div key={i} className="flex items-start gap-3 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
-                                                                <div className="mt-1 w-5 h-5 rounded-full bg-[#2563EB]/20 flex items-center justify-center flex-shrink-0 text-[#60A5FA]">
+                                                                <div className="mt-1 w-5 h-5 rounded-full bg-[#1133FF]/20 flex items-center justify-center flex-shrink-0 text-[#88A7FD]">
                                                                     <Check className="w-3 h-3" />
                                                                 </div>
                                                                 <span className="text-[15px] text-gray-200">{feature}</span>
@@ -147,7 +147,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                                                 {service.linkUrl && (
                                                     <Link
                                                         href={service.linkUrl}
-                                                        className="inline-flex items-center gap-2 text-white font-medium border-b border-[#2563EB] pb-1 hover:text-[#60A5FA] hover:border-[#60A5FA] transition-all"
+                                                        className="inline-flex items-center gap-2 text-white font-medium border-b border-[#1133FF] pb-1 hover:text-[#88A7FD] hover:border-[#88A7FD] transition-all"
                                                     >
                                                         {service.linkText || 'Request Access'}
                                                         <ArrowUpRight className="w-4 h-4" />
@@ -178,7 +178,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                                         {/* Content Side */}
                                         <div className="flex-1">
                                             <div className="flex items-center gap-4 mb-6">
-                                                <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${isEven ? 'bg-white border border-[#E5E7EB] text-[#2563EB]' : 'bg-[#eff4ff] text-[#2563EB]'}`}>
+                                                <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${isEven ? 'bg-white border border-[#E5E7EB] text-[#1133FF]' : 'bg-[#eff4ff] text-[#1133FF]'}`}>
                                                     <IconComponent className="w-6 h-6" />
                                                 </div>
                                                 <h3 className="text-[28px] font-display font-medium text-[#111827]">{service.title}</h3>
@@ -192,8 +192,8 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                                                 <ul className="space-y-4 mb-8">
                                                     {service.features.map((feature, i) => (
                                                         <li key={i} className="flex items-start gap-3">
-                                                            <div className="w-6 h-6 rounded-full bg-[#DBEAFE] flex items-center justify-center flex-shrink-0 mt-0.5">
-                                                                <div className="w-2 h-2 rounded-full bg-[#2563EB]" />
+                                                            <div className="w-6 h-6 rounded-full bg-[#DCE4FE] flex items-center justify-center flex-shrink-0 mt-0.5">
+                                                                <div className="w-2 h-2 rounded-full bg-[#1133FF]" />
                                                             </div>
                                                             <span className="text-[16px] text-[#374151]">{feature}</span>
                                                         </li>
@@ -204,7 +204,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                                             {service.linkUrl && (
                                                 <Link
                                                     href={service.linkUrl}
-                                                    className="group inline-flex items-center text-[15px] font-semibold text-[#2563EB] hover:text-[#1E3A8A] transition-colors"
+                                                    className="group inline-flex items-center text-[15px] font-semibold text-[#1133FF] hover:text-[#0825B4] transition-colors"
                                                 >
                                                     {service.linkText || 'Learn more'}
                                                     <ArrowUpRight className="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
@@ -214,28 +214,28 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
 
                                         {/* Visual Side — Clean icon card */}
                                         <div className="w-full lg:w-[42%] flex-shrink-0">
-                                            <div className={`aspect-[4/3] rounded-2xl flex items-center justify-center relative overflow-hidden ${isEven ? 'bg-gradient-to-br from-[#EFF6FF] to-[#F0F7FF] border border-[#DBEAFE]' : 'bg-gradient-to-br from-[#F8F9FB] to-white border border-[#E5E7EB]'}`}>
+                                            <div className={`aspect-[4/3] rounded-2xl flex items-center justify-center relative overflow-hidden ${isEven ? 'bg-gradient-to-br from-[#EEF2FF] to-[#F2F5FF] border border-[#DCE4FE]' : 'bg-gradient-to-br from-[#F8F9FB] to-white border border-[#E5E7EB]'}`}>
                                                 {/* Subtle dot grid */}
                                                 <div
                                                     className="absolute inset-0 opacity-[0.035]"
                                                     style={{
-                                                        backgroundImage: 'radial-gradient(circle, #2563EB 1px, transparent 0)',
+                                                        backgroundImage: 'radial-gradient(circle, #1133FF 1px, transparent 0)',
                                                         backgroundSize: '32px 32px'
                                                     }}
                                                 />
                                                 {/* Decorative circles */}
-                                                <div className="absolute top-5 right-5 w-20 h-20 rounded-full border border-[#2563EB]/10 bg-[#2563EB]/5" />
-                                                <div className="absolute bottom-5 left-5 w-12 h-12 rounded-full border border-[#2563EB]/10 bg-[#2563EB]/5" />
-                                                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full bg-[#2563EB]/5" />
+                                                <div className="absolute top-5 right-5 w-20 h-20 rounded-full border border-[#1133FF]/10 bg-[#1133FF]/5" />
+                                                <div className="absolute bottom-5 left-5 w-12 h-12 rounded-full border border-[#1133FF]/10 bg-[#1133FF]/5" />
+                                                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full bg-[#1133FF]/5" />
                                                 {/* Icon */}
                                                 <div className="relative z-10 flex flex-col items-center gap-5">
-                                                    <div className="w-24 h-24 rounded-3xl bg-white shadow-xl shadow-[#2563EB]/10 border border-[#E5E7EB]/80 flex items-center justify-center">
-                                                        <IconComponent className="w-12 h-12 text-[#2563EB]" />
+                                                    <div className="w-24 h-24 rounded-3xl bg-white shadow-xl shadow-[#1133FF]/10 border border-[#E5E7EB]/80 flex items-center justify-center">
+                                                        <IconComponent className="w-12 h-12 text-[#1133FF]" />
                                                     </div>
                                                     <div className="flex gap-2 items-center">
-                                                        <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/25" />
-                                                        <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/60" />
-                                                        <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/25" />
+                                                        <div className="w-1.5 h-1.5 rounded-full bg-[#1133FF]/25" />
+                                                        <div className="w-1.5 h-1.5 rounded-full bg-[#1133FF]/60" />
+                                                        <div className="w-1.5 h-1.5 rounded-full bg-[#1133FF]/25" />
                                                     </div>
                                                 </div>
                                             </div>
@@ -258,7 +258,7 @@ export default function ServicePageClient({ pageData, siteSettings, defaultBadge
                         <div className="flex flex-col sm:flex-row gap-3 justify-center">
                             <Link
                                 href={primaryCtaLink}
-                                className="bg-[#0A1A2F] text-white px-7 py-3.5 rounded-md text-[14px] font-semibold hover:bg-[#1E3A8A] transition-colors"
+                                className="bg-[#0A1A2F] text-white px-7 py-3.5 rounded-md text-[14px] font-semibold hover:bg-[#0825B4] transition-colors"
                             >
                                 {primaryCtaText}
                             </Link>

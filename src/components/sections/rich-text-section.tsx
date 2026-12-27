@@ -32,7 +32,7 @@ const portableTextComponents: PortableTextComponents = {
             </p>
         ),
         blockquote: ({ children }) => (
-            <blockquote className="border-l-4 border-[#2563EB] pl-4 my-6 italic text-[#6B7280]">
+            <blockquote className="border-l-4 border-[#1133FF] pl-4 my-6 italic text-[#6B7280]">
                 {children}
             </blockquote>
         ),
@@ -49,7 +49,7 @@ const portableTextComponents: PortableTextComponents = {
                     href={value?.href}
                     target={target}
                     rel={rel}
-                    className="text-[#2563EB] hover:text-[#1E3A8A] underline transition-colors"
+                    className="text-[#1133FF] hover:text-[#0825B4] underline transition-colors"
                 >
                     {children}
                 </a>
@@ -88,7 +88,7 @@ export default function RichTextSection({ data }: RichTextSectionProps) {
     const bgColorClasses = {
         white: 'bg-white',
         gray: 'bg-[#F8F9FB]',
-        teal: 'bg-[#2563EB]/5',
+        teal: 'bg-[#1133FF]/5',
     }
 
     const bgClass = bgColorClasses[data.backgroundColor || 'white']

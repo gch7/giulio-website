@@ -117,7 +117,7 @@ export default function HeroSection({ data }: HeroSectionProps) {
           <div ref={badgeRef} className="flex items-center justify-center">
             {content.badge && (
               <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-wide border rounded-full px-3 py-1 text-[#6B7280] bg-[#0A1A2F]/5 border-[#0A1A2F]/10">
-                <Activity className="h-3.5 w-3.5 text-[#2563EB]" />
+                <Activity className="h-3.5 w-3.5 text-[#1133FF]" />
                 {content.badge}
               </span>
             )}
@@ -126,7 +126,7 @@ export default function HeroSection({ data }: HeroSectionProps) {
           <div ref={titleRef} className="text-center max-w-4xl mt-8 mx-auto">
             <h1 className="md:text-5xl lg:text-6xl text-3xl font-display font-semibold text-[#0A1A2F] tracking-tight leading-[1.1]">
               <span className="block">{content.titleLine1}</span>
-              <span className="block mt-2 bg-clip-text text-transparent italic font-display bg-gradient-to-r from-[#111827] via-[#2563EB] to-[#1E3A8A]">
+              <span className="block mt-2 bg-clip-text text-transparent italic font-display bg-gradient-to-r from-[#111827] via-[#1133FF] to-[#0825B4]">
                 {content.titleLine2}
               </span>
             </h1>
@@ -145,8 +145,8 @@ export default function HeroSection({ data }: HeroSectionProps) {
                 const IconComponent = iconMap[bullet.icon ?? ''] ?? TrendingUp;
                 return (
                   <div key={index} className="flex items-start gap-3">
-                    <div className="w-6 h-6 bg-[#2563EB]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <IconComponent className="w-3.5 h-3.5 text-[#2563EB]" />
+                    <div className="w-6 h-6 bg-[#1133FF]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <IconComponent className="w-3.5 h-3.5 text-[#1133FF]" />
                     </div>
                     <span className="text-[15px] text-[#6B7280] leading-relaxed">{bullet.text}</span>
                   </div>
@@ -164,7 +164,7 @@ export default function HeroSection({ data }: HeroSectionProps) {
                   onMouseMove={handleMouseMove}
                   onMouseEnter={(e) => e.currentTarget.style.setProperty('--o', '1')}
                   onMouseLeave={(e) => e.currentTarget.style.setProperty('--o', '0')}
-                  className="btn-glow relative z-10 overflow-hidden transition-transform duration-150 ease-out active:scale-[0.98] bg-[#2563EB] text-white border-[#2563EB] border rounded-xl py-3.5 px-8 shadow-lg shadow-[#2563EB]/20"
+                  className="btn-glow relative z-10 overflow-hidden transition-transform duration-150 ease-out active:scale-[0.98] bg-[#1133FF] text-white border-[#1133FF] border rounded-xl py-3.5 px-8 shadow-lg shadow-[#1133FF]/20"
                 >
                   <Link href={getLocalizedHref(content.primaryCTA.href, locale)} className="relative z-10 inline-flex items-center gap-2 font-semibold text-[14px]">
                     {content.primaryCTA.text}
@@ -179,7 +179,7 @@ export default function HeroSection({ data }: HeroSectionProps) {
                   aria-hidden="true"
                   className="pointer-events-none absolute -bottom-3 left-1/2 -translate-x-1/2 h-6 w-52 rounded-full opacity-70 group-hover:opacity-100 transition-opacity"
                   style={{
-                    background: 'radial-gradient(60% 100% at 50% 50%, rgba(37,99,235,.35), rgba(37,99,235,.18) 35%, transparent 70%)',
+                    background: 'radial-gradient(60% 100% at 50% 50%, rgba(17,51,255,.35), rgba(17,51,255,.18) 35%, transparent 70%)',
                     filter: 'blur(10px) saturate(120%)'
                   }}
                 />

@@ -2,12 +2,11 @@
 
 import React, { useRef } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ChevronDown, Menu, X, ChevronRight } from 'lucide-react';
 import type { SiteSettings, UIStrings } from '@/types/sanity';
-import { getImageUrl } from '@/sanity/lib/image';
+import { LogoGamma } from '@/components/brand/logo-gamma';
 import { LanguageSwitcher, LanguageSwitcherMobile } from '@/components/language-switcher';
 import { useParams } from 'next/navigation';
 import { getLocalizedHref } from '@/lib/utils';
@@ -33,9 +32,6 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
 
   // Use CMS data or return null/skeleton if critical data is missing
   const siteName = siteSettings?.siteName;
-  const logoText = siteSettings?.logoText;
-  const logoImage = siteSettings?.logo;
-  const logoUrl = logoImage ? getImageUrl(logoImage, { width: 36, height: 36 }) : null;
 
   const navItems = siteSettings?.navItems || [];
   const navCTA = siteSettings?.navCTA;
@@ -85,24 +81,8 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
       <nav ref={navRef} className="sticky top-0 z-50 w-full bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#E5E7EB]">
         <div className="relative flex h-[72px] items-center justify-between px-6 md:px-12 max-w-[1400px] mx-auto">
           <div ref={logoRef} className="flex-shrink-0">
-            <Link href={getLocalizedHref('/', locale)} className="flex items-center gap-3" aria-label={logoAriaLabel}>
-              {logoUrl && (
-                <Image
-                  src={logoUrl}
-                  alt={siteName || ''}
-                  width={36}
-                  height={36}
-                  className="rounded"
-                />
-              )}
-              {!logoUrl && logoText && logoText.length <= 3 && (
-                <div className="w-9 h-9 border border-[#2563EB]/30 rounded flex items-center justify-center bg-[#2563EB]/5">
-                  <span className="text-[#2563EB] font-display font-semibold text-lg tracking-tight">{logoText}</span>
-                </div>
-              )}
-              {siteName && (
-                <span className="text-[17px] font-display font-semibold text-[#0A1A2F] tracking-tight">{siteName}</span>
-              )}
+            <Link href={getLocalizedHref('/', locale)} className="flex items-center" aria-label={logoAriaLabel || siteName || 'Gamma Capital'}>
+              <LogoGamma altezza={30} />
             </Link>
           </div>
 
@@ -116,7 +96,7 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
                     onMouseEnter={() => setIsSolutionsOpen(true)}
                     onMouseLeave={() => setIsSolutionsOpen(false)}
                   >
-                    <button className="flex items-center h-[72px] px-5 relative hover:text-[#2563EB] transition-colors gap-1.5">
+                    <button className="flex items-center h-[72px] px-5 relative hover:text-[#1133FF] transition-colors gap-1.5">
                       <span className="text-[14px] font-medium text-[#6B7280] hover:text-[#111827] transition-colors">{item.text}</span>
                       <ChevronDown className="w-3.5 h-3.5 text-[#9CA3AF]" />
                     </button>
@@ -149,13 +129,13 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
                 <div className="w-px h-5 bg-[#E5E7EB]" />
                 <a
                   href={PORTALE_URL}
-                  className="rounded-md border border-[#D1D5DB] px-5 py-2.5 text-[13px] font-semibold text-[#0A1A2F] hover:border-[#2563EB] hover:text-[#2563EB] transition-colors"
+                  className="rounded-md border border-[#D1D5DB] px-5 py-2.5 text-[13px] font-semibold text-[#0A1A2F] hover:border-[#1133FF] hover:text-[#1133FF] transition-colors"
                 >
                   {testoAccedi}
                 </a>
                 <Link
                   href={getLocalizedHref(navCTA.href, locale)}
-                  className="bg-[#2563EB] text-white px-5 py-2.5 rounded-md text-[13px] font-semibold hover:bg-[#1E3A8A] transition-colors"
+                  className="bg-[#1133FF] text-white px-5 py-2.5 rounded-md text-[13px] font-semibold hover:bg-[#0825B4] transition-colors"
                 >
                   {navCTA.text}
                 </Link>
@@ -194,7 +174,7 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
                     className="flex items-center justify-between py-6 group"
                   >
                     <span className="text-[25px] font-display font-medium tracking-tight text-[#111827]">{item.text}</span>
-                    <ChevronRight className="w-6 h-6 text-[#9CA3AF] group-active:text-[#2563EB] transition-colors" />
+                    <ChevronRight className="w-6 h-6 text-[#9CA3AF] group-active:text-[#1133FF] transition-colors" />
                   </Link>
                 </div>
               ))}
@@ -204,7 +184,7 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
             <div className="mt-8 grid grid-cols-2 gap-3">
               <a
                 href={PORTALE_URL}
-                className="flex min-h-12 items-center justify-center rounded-md border border-[#D1D5DB] px-4 text-[15px] font-semibold text-[#0A1A2F] active:border-[#2563EB]"
+                className="flex min-h-12 items-center justify-center rounded-md border border-[#D1D5DB] px-4 text-[15px] font-semibold text-[#0A1A2F] active:border-[#1133FF]"
               >
                 {testoAccedi}
               </a>
@@ -212,7 +192,7 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
                 <Link
                   href={getLocalizedHref(navCTA.href, locale)}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="flex min-h-12 items-center justify-center rounded-md bg-[#2563EB] px-4 text-[15px] font-semibold text-white active:bg-[#1E3A8A]"
+                  className="flex min-h-12 items-center justify-center rounded-md bg-[#1133FF] px-4 text-[15px] font-semibold text-white active:bg-[#0825B4]"
                 >
                   {navCTA.text}
                 </Link>
@@ -232,7 +212,7 @@ export default function NavigationHeader({ siteSettings, uiStrings }: Navigation
                     key={index}
                     href={getLocalizedHref(item.href, locale)}
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="text-[#2563EB] text-[15px] font-semibold tracking-tight hover:opacity-80 transition-opacity"
+                    className="text-[#1133FF] text-[15px] font-semibold tracking-tight hover:opacity-80 transition-opacity"
                   >
                     {item.text}
                   </Link>

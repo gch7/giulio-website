@@ -42,12 +42,12 @@ export default async function NotFound() {
 
             <main className="flex-1 flex items-center justify-center p-6 md:p-12 relative overflow-hidden">
                 {/* Background Decorative Elements */}
-                <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-[#2563EB]/5 rounded-full blur-3xl -z-10" />
-                <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#2563EB]/3 rounded-full blur-3xl -z-10" />
+                <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-[#1133FF]/5 rounded-full blur-3xl -z-10" />
+                <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#1133FF]/3 rounded-full blur-3xl -z-10" />
 
                 <div className="max-w-2xl w-full text-center space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
                     {/* Subtle 404 Badge */}
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#2563EB]/10 border border-[#2563EB]/20 text-[#2563EB] text-[11px] font-bold uppercase tracking-wider">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1133FF]/10 border border-[#1133FF]/20 text-[#1133FF] text-[11px] font-bold uppercase tracking-wider">
                         {content.badge}
                     </div>
 
@@ -56,7 +56,7 @@ export default async function NotFound() {
                             {titleHighlight ? (
                                 <>
                                     {titleBefore}
-                                    <span className="text-[#2563EB]">{titleHighlight}</span>
+                                    <span className="text-[#1133FF]">{titleHighlight}</span>
                                     {titleAfter}
                                 </>
                             ) : (
@@ -72,14 +72,14 @@ export default async function NotFound() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-12 max-w-md mx-auto">
                         <Link
                             href="/"
-                            className="flex items-center justify-center gap-2 bg-[#0A1A2F] text-white py-4 px-6 rounded-xl font-semibold text-[14px] hover:bg-[#1E3A8A] transition-all active:scale-[0.98] shadow-lg shadow-black/5"
+                            className="flex items-center justify-center gap-2 bg-[#0A1A2F] text-white py-4 px-6 rounded-xl font-semibold text-[14px] hover:bg-[#0825B4] transition-all active:scale-[0.98] shadow-lg shadow-black/5"
                         >
                             <Home className="w-4 h-4" />
                             {content.homeButton}
                         </Link>
                         <Link
                             href="/contact"
-                            className="flex items-center justify-center gap-2 bg-white text-[#111827] py-4 px-6 rounded-xl font-semibold text-[14px] border border-[#E5E7EB] hover:border-[#2563EB]/50 hover:bg-[#2563EB]/5 transition-all active:scale-[0.98]"
+                            className="flex items-center justify-center gap-2 bg-white text-[#111827] py-4 px-6 rounded-xl font-semibold text-[14px] border border-[#E5E7EB] hover:border-[#1133FF]/50 hover:bg-[#1133FF]/5 transition-all active:scale-[0.98]"
                         >
                             <ArrowLeft className="w-4 h-4" />
                             {content.contactButton}
@@ -97,7 +97,7 @@ export default async function NotFound() {
                                     <Link
                                         key={link.label}
                                         href={link.href}
-                                        className="px-4 py-2 rounded-lg bg-white border border-[#E5E7EB] text-[13px] text-[#6B7280] font-medium hover:text-[#2563EB] hover:border-[#2563EB]/30 transition-colors"
+                                        className="px-4 py-2 rounded-lg bg-white border border-[#E5E7EB] text-[13px] text-[#6B7280] font-medium hover:text-[#1133FF] hover:border-[#1133FF]/30 transition-colors"
                                     >
                                         {link.label}
                                     </Link>

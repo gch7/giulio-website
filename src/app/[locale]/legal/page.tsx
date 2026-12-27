@@ -103,8 +103,8 @@ export default async function LegalPage({ params }: PageProps) {
         <section className="w-full bg-[#fafafa] py-10 md:py-20 px-6 md:px-12">
           <div className="max-w-[800px] mx-auto">
             <div className="text-center mb-10 md:mb-14">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#2563EB]/10 border border-[#2563EB]/20 rounded-full mb-5">
-                <span className="text-[12px] font-medium text-[#2563EB] tracking-wide uppercase">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#1133FF]/10 border border-[#1133FF]/20 rounded-full mb-5">
+                <span className="text-[12px] font-medium text-[#1133FF] tracking-wide uppercase">
                   FINMA · LSerFi · LIsFi
                 </span>
               </div>
@@ -123,7 +123,7 @@ export default async function LegalPage({ params }: PageProps) {
               <ul className="space-y-3">
                 {t.notDo.map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-[#2563EB] flex-shrink-0" />
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-[#1133FF] flex-shrink-0" />
                     <span className="text-[14px] md:text-[15px] text-[#374151] leading-relaxed">{item}</span>
                   </li>
                 ))}
@@ -137,7 +137,7 @@ export default async function LegalPage({ params }: PageProps) {
               <ul className="space-y-3">
                 {t.doList.map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-[#2563EB] flex-shrink-0" />
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-[#1133FF] flex-shrink-0" />
                     <span className="text-[14px] md:text-[15px] text-[#374151] leading-relaxed">{item}</span>
                   </li>
                 ))}

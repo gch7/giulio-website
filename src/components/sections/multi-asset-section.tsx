@@ -102,9 +102,9 @@ export default function MultiAssetSection({ data }: MultiAssetSectionProps) {
                         return (
                             <div
                                 key={index}
-                                className="flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E5E7EB] rounded-full hover:border-[#2563EB]/30 hover:shadow-sm transition-all duration-200"
+                                className="flex items-center gap-2 px-4 py-2.5 bg-white border border-[#E5E7EB] rounded-full hover:border-[#1133FF]/30 hover:shadow-sm transition-all duration-200"
                             >
-                                <IconComponent className="w-4 h-4 text-[#2563EB]" />
+                                <IconComponent className="w-4 h-4 text-[#1133FF]" />
                                 <span className="text-[14px] font-medium text-[#374151]">{asset.label}</span>
                             </div>
                         );

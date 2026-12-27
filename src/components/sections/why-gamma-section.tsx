@@ -93,10 +93,10 @@ export default function WhyGammaSection({ data }: WhyGammaSectionProps) {
                         return (
                             <div
                                 key={index}
-                                className="flex items-center gap-4 p-5 bg-[#F8F9FB] rounded-xl border border-[#E5E7EB] hover:border-[#2563EB]/30 hover:shadow-sm transition-all duration-200"
+                                className="flex items-center gap-4 p-5 bg-[#F8F9FB] rounded-xl border border-[#E5E7EB] hover:border-[#1133FF]/30 hover:shadow-sm transition-all duration-200"
                             >
-                                <div className="w-10 h-10 bg-[#2563EB]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                                    <IconComponent className="w-5 h-5 text-[#2563EB]" />
+                                <div className="w-10 h-10 bg-[#1133FF]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <IconComponent className="w-5 h-5 text-[#1133FF]" />
                                 </div>
                                 <p className="text-[15px] md:text-[16px] text-[#374151] font-medium">
                                     {reason.text}

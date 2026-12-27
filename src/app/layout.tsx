@@ -17,17 +17,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GAMMA Capital",
+  metadataBase: new URL("https://www.gammacap.ch"),
+  title: "Gamma Capital",
   description: "Investment and consulting services",
+  // «?v=2» obbliga i browser a buttare la vecchia icona GC. File da ~/Developer/gammacap-logo (sorgenti/web.py).
   icons: {
     icon: [
-      { url: '/favicon.ico' },
-      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
-      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: "/favicon.ico?v=2", sizes: "48x48" },
+      { url: "/icona-gamma.svg?v=2", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png?v=2", sizes: "96x96", type: "image/png" },
     ],
-    apple: [
-      { url: '/apple-touch-icon.png' },
-    ],
+    apple: [{ url: "/apple-touch-icon.png?v=2", sizes: "180x180" }],
   },
 };
 

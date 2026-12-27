@@ -27,6 +27,9 @@ interface SolutionsPageClientProps {
   uiStrings?: UIStrings | null;
 }
 
+/** I contenuti hanno ancora salvato il blu di prima: qui diventa quello del marchio. */
+const tinta = (c?: string) => (c?.toUpperCase() === '#2563EB' ? '#1133FF' : c);
+
 export default function SolutionsPageClient({ pageData, siteSettings, uiStrings }: SolutionsPageClientProps) {
   const heroBadge = pageData?.heroBadge ?? '';
   const heroTitle = pageData?.heroTitle ?? '';
@@ -111,9 +114,9 @@ export default function SolutionsPageClient({ pageData, siteSettings, uiStrings 
       <main>
         <section ref={heroRef} className="w-full bg-[#fafafa] py-16 md:py-24 px-6 md:px-12">
           <div className="max-w-[1200px] mx-auto text-center">
-            <div ref={badgeRef} className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#2563EB]/10 border border-[#2563EB]/20 rounded-full mb-8">
-              <TrendingUp className="w-4 h-4 text-[#2563EB]" />
-              <span className="text-[12px] font-medium text-[#2563EB] tracking-wide uppercase">{heroBadge}</span>
+            <div ref={badgeRef} className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#1133FF]/10 border border-[#1133FF]/20 rounded-full mb-8">
+              <TrendingUp className="w-4 h-4 text-[#1133FF]" />
+              <span className="text-[12px] font-medium text-[#1133FF] tracking-wide uppercase">{heroBadge}</span>
             </div>
             <h1 ref={titleRef} className="text-[36px] md:text-[48px] font-display font-medium tracking-[-0.03em] leading-[1.1] mb-6 text-[#111827]">
               {heroTitle.replace(heroSubtitle, '')}
@@ -137,9 +140,9 @@ export default function SolutionsPageClient({ pageData, siteSettings, uiStrings 
                     <div className="flex-shrink-0">
                       <div
                         className="w-14 h-14 rounded-xl flex items-center justify-center"
-                        style={{ backgroundColor: `${solution.color}15` }}
+                        style={{ backgroundColor: `${tinta(solution.color)}15` }}
                       >
-                        <div style={{ color: solution.color }}>
+                        <div style={{ color: tinta(solution.color) }}>
                           <IconComponent className="w-6 h-6" />
                         </div>
                       </div>
@@ -154,7 +157,7 @@ export default function SolutionsPageClient({ pageData, siteSettings, uiStrings 
                             key={i}
                             className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#F8F9FB] border border-[#E5E7EB] rounded-full text-[12px] text-[#374151]"
                           >
-                            <Shield className="w-3 h-3 text-[#2563EB]" />
+                            <Shield className="w-3 h-3 text-[#1133FF]" />
                             {feature}
                           </span>
                         ))}
@@ -163,7 +166,7 @@ export default function SolutionsPageClient({ pageData, siteSettings, uiStrings 
 
                     {hasLink && (
                       <div className="flex-shrink-0 lg:self-center">
-                        <div className="inline-flex items-center gap-2 text-[#2563EB] font-medium text-[14px] group-hover:gap-3 transition-all">
+                        <div className="inline-flex items-center gap-2 text-[#1133FF] font-medium text-[14px] group-hover:gap-3 transition-all">
                           <span>{exploreLabel}</span>
                           <ArrowRight className="w-4 h-4" />
                         </div>
@@ -177,7 +180,7 @@ export default function SolutionsPageClient({ pageData, siteSettings, uiStrings 
                     <Link
                       key={index}
                       href={solution.href!} // We know it exists because of the check
-                      className="group relative border border-[#E5E7EB] rounded-xl p-8 bg-white hover:border-[#2563EB]/30 hover:shadow-md transition-all duration-300"
+                      className="group relative border border-[#E5E7EB] rounded-xl p-8 bg-white hover:border-[#1133FF]/30 hover:shadow-md transition-all duration-300"
                     >
                       {CardContent}
                     </Link>
@@ -206,7 +209,7 @@ export default function SolutionsPageClient({ pageData, siteSettings, uiStrings 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link
                 href={primaryCtaLink}
-                className="bg-[#0A1A2F] text-white px-7 py-3.5 rounded-md text-[14px] font-semibold hover:bg-[#1E3A8A] transition-colors"
+                className="bg-[#0A1A2F] text-white px-7 py-3.5 rounded-md text-[14px] font-semibold hover:bg-[#0825B4] transition-colors"
               >
                 {primaryCtaText}
               </Link>

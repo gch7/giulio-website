@@ -46,8 +46,8 @@ export default function ThreeServicesCards({ data }: ThreeServicesCardsProps) {
               href={card.href}
               className="group relative border border-[#0A1A2F]/10 rounded-xl p-7 bg-[#F8F9FB] hover:bg-white hover:border-[#0A1A2F]/20 hover:shadow-sm flex flex-col h-full transition-all duration-300"
             >
-              <div className="w-10 h-10 bg-white border border-[#E5E7EB] rounded-lg flex items-center justify-center mb-5 group-hover:border-[#2563EB]/30 transition-colors">
-                <div className="text-[#2563EB]">
+              <div className="w-10 h-10 bg-white border border-[#E5E7EB] rounded-lg flex items-center justify-center mb-5 group-hover:border-[#1133FF]/30 transition-colors">
+                <div className="text-[#1133FF]">
                   <IconComponent className="w-5 h-5" />
                 </div>
               </div>
@@ -57,7 +57,7 @@ export default function ThreeServicesCards({ data }: ThreeServicesCardsProps) {
               <p className="text-[14px] leading-relaxed text-[#6B7280] mb-5 flex-1">
                 {card.description}
               </p>
-              <div className="flex items-center gap-2 text-[#2563EB] font-medium text-[13px]">
+              <div className="flex items-center gap-2 text-[#1133FF] font-medium text-[13px]">
                 <span>{card.linkText || 'Learn more'}</span>
                 <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>

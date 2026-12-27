@@ -76,7 +76,7 @@ export default function TestimonialCTA({ data }: TestimonialCTAProps) {
         <h2 ref={titleRef} className="text-[32px] md:text-[48px] font-display font-medium tracking-[-0.02em] leading-[1.15] mb-6 text-[#111827]">
           {content.titleLine1}<br />
           {content.titleLine2 && (
-            <span className="bg-clip-text text-transparent italic font-display bg-gradient-to-r from-[#111827] via-[#2563EB] to-[#1E3A8A]">
+            <span className="bg-clip-text text-transparent italic font-display bg-gradient-to-r from-[#111827] via-[#1133FF] to-[#0825B4]">
               {content.titleLine2}
             </span>
           )}
@@ -90,7 +90,7 @@ export default function TestimonialCTA({ data }: TestimonialCTAProps) {
           {content.primaryCTA && (
             <Link
               href={content.primaryCTA.href}
-              className="inline-flex items-center justify-center gap-2 bg-[#2563EB] text-white px-8 py-4 rounded-xl text-[15px] font-semibold hover:bg-[#1E3A8A] transition-colors shadow-lg shadow-[#2563EB]/20"
+              className="inline-flex items-center justify-center gap-2 bg-[#1133FF] text-white px-8 py-4 rounded-xl text-[15px] font-semibold hover:bg-[#0825B4] transition-colors shadow-lg shadow-[#1133FF]/20"
             >
               {content.primaryCTA.text}
               <ArrowRight className="w-4 h-4" />

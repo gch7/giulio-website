@@ -232,7 +232,7 @@ const solutionsPage = {
             title: 'Market Intelligence',
             description: 'Data-driven analysis and research reports.',
             icon: 'BarChart3',
-            color: '#2563EB',
+            color: '#1133FF',
             href: '/solutions/strategy-insights',
             features: ['Daily Reports', 'Market Analysis', 'Trend Identification']
         },
@@ -424,8 +424,8 @@ const consultingPage = {
                 { _key: 'pf-1', icon: 'BarChart3', title: 'Multi-Asset Analysis', desc: 'Equities, Options, Crypto, Real Estate.' },
                 { _key: 'pf-2', icon: 'Target', title: 'Risk Mapping', desc: 'Identify hidden correlations and imbalances.' }
             ],
-            iconGradient: "from-[#2563EB] to-[#1E3A8A]",
-            shadowColor: "shadow-[#2563EB]/20"
+            iconGradient: "from-[#1133FF] to-[#0825B4]",
+            shadowColor: "shadow-[#1133FF]/20"
         },
         {
             _key: 'ss-2',

@@ -1,14 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
 import { useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import { Mail, Linkedin, Twitter, Facebook, Instagram, Youtube, Github } from 'lucide-react';
 import type { SiteSettings } from '@/types/sanity';
-import { getImageUrl } from '@/sanity/lib/image';
+import { LogoGamma } from '@/components/brand/logo-gamma';
 import { useParams } from 'next/navigation';
 import { getLocalizedHref } from '@/lib/utils';
 
@@ -47,9 +46,6 @@ export default function Footer({ siteSettings }: FooterProps) {
 
   // Use CMS data or return safe defaults/null
   const siteName = siteSettings?.siteName;
-  const logoText = siteSettings?.logoText;
-  const logoImage = siteSettings?.logo;
-  const logoUrl = logoImage ? getImageUrl(logoImage, { width: 32, height: 32 }) : null;
   const footerDescription = siteSettings?.footerDescription;
   const socialLinks = siteSettings?.socialLinks || [];
   const footerColumns = siteSettings?.footerColumns || [];
@@ -100,24 +96,8 @@ export default function Footer({ siteSettings }: FooterProps) {
       <div className="w-full max-w-[1200px] mx-auto px-6 md:px-12 py-16">
         <div ref={columnsRef} className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="flex flex-col gap-4 md:col-span-1">
-            <Link href={getLocalizedHref('/', locale)} className="flex items-center gap-3 mb-2">
-              {logoUrl && (
-                <Image
-                  src={logoUrl}
-                  alt={siteName || ''}
-                  width={32}
-                  height={32}
-                  className="rounded"
-                />
-              )}
-              {!logoUrl && logoText && logoText.length <= 3 && (
-                <div className="w-8 h-8 border border-[#2563EB]/30 rounded flex items-center justify-center bg-[#2563EB]/5">
-                  <span className="text-[#2563EB] font-display font-semibold text-base tracking-tight">{logoText}</span>
-                </div>
-              )}
-              {siteName && (
-                <span className="text-[15px] font-display font-semibold text-[#111827] tracking-tight">{siteName}</span>
-              )}
+            <Link href={getLocalizedHref('/', locale)} className="flex items-center mb-2">
+              <LogoGamma altezza={26} titolo={siteName || 'Gamma Capital'} />
             </Link>
             {footerDescription && (
               <p className="text-[13px] text-[#6B7280] leading-relaxed">
@@ -133,11 +113,11 @@ export default function Footer({ siteSettings }: FooterProps) {
                   <a
                     key={index}
                     href={href}
-                    className="w-8 h-8 border border-[#E5E7EB] rounded-lg flex items-center justify-center hover:border-[#2563EB]/50 hover:bg-[#2563EB]/5 transition-colors"
+                    className="w-8 h-8 border border-[#E5E7EB] rounded-lg flex items-center justify-center hover:border-[#1133FF]/50 hover:bg-[#1133FF]/5 transition-colors"
                     target={social.platform !== 'email' ? '_blank' : undefined}
                     rel={social.platform !== 'email' ? 'noopener noreferrer' : undefined}
                   >
-                    <IconComponent className="w-4 h-4 text-[#6B7280] hover:text-[#2563EB]" />
+                    <IconComponent className="w-4 h-4 text-[#6B7280] hover:text-[#1133FF]" />
                   </a>
                 );
               })}

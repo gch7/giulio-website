@@ -110,7 +110,7 @@ export default defineType({
                             name: 'color',
                             title: 'Accent Color',
                             type: 'string',
-                            initialValue: '#2563EB',
+                            initialValue: '#1133FF',
                         }),
                         defineField({
                             name: 'href',

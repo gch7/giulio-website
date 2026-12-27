@@ -111,16 +111,16 @@ export default function WhatWeDo({ data }: WhatWeDoProps) {
               <Link
                 key={service._key}
                 href={service.href}
-                className="group relative border border-[#E5E7EB] rounded-2xl p-8 bg-gradient-to-b from-[#F8F9FB] to-white hover:border-[#2563EB]/30 hover:shadow-lg hover:shadow-[#2563EB]/5 transition-all duration-300 flex flex-col h-full"
+                className="group relative border border-[#E5E7EB] rounded-2xl p-8 bg-gradient-to-b from-[#F8F9FB] to-white hover:border-[#1133FF]/30 hover:shadow-lg hover:shadow-[#1133FF]/5 transition-all duration-300 flex flex-col h-full"
               >
-                <div className="w-12 h-12 bg-[#2563EB]/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#2563EB]/15 transition-colors">
-                  <div className="text-[#2563EB]">
+                <div className="w-12 h-12 bg-[#1133FF]/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#1133FF]/15 transition-colors">
+                  <div className="text-[#1133FF]">
                     <IconComponent className="w-6 h-6" />
                   </div>
                 </div>
                 <h3 className="text-[18px] font-display font-semibold text-[#111827] mb-4 leading-tight">{service.title}</h3>
                 <p className="text-[14px] text-[#6B7280] leading-relaxed mb-6 flex-1">{service.description}</p>
-                <div className="flex items-center gap-1.5 text-[#2563EB] text-[13px] font-medium">
+                <div className="flex items-center gap-1.5 text-[#1133FF] text-[13px] font-medium">
                   <span>{service.linkText || 'Learn more'}</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>

@@ -25,7 +25,7 @@
   --color-muted: #F8F9FB;
   --color-muted-foreground: #6B7280;
 
-  --color-accent: #2563EB;
+  --color-accent: #1133FF;
   --color-accent-foreground: #FFFFFF;
 
   --color-destructive: #ef4444;
@@ -33,10 +33,10 @@
 
   --color-border: #E5E7EB;
   --color-input: #E5E7EB;
-  --color-ring: #2563EB;
+  --color-ring: #1133FF;
 
   /* Chart Colors (Keeping defaults or adjusting if needed) */
-  --color-chart-1: #3b82f6;
+  --color-chart-1: #1133FF;
   --color-chart-2: #22c55e;
   --color-chart-3: #eab308;
   --color-chart-4: #ef4444;
@@ -47,25 +47,25 @@
   --color-sidebar-foreground: #6B7280;
   --color-sidebar-primary: #0A1A2F;
   --color-sidebar-primary-foreground: #FFFFFF;
-  --color-sidebar-accent: #E8F1FF;
+  --color-sidebar-accent: #E8EEFE;
   --color-sidebar-accent-foreground: #0A1A2F;
   --color-sidebar-border: #E5E7EB;
-  --color-sidebar-ring: #2563EB;
+  --color-sidebar-ring: #1133FF;
 
   /* Custom Colors from User Request */
-  --color-support-blue: #E8F1FF;
+  --color-support-blue: #E8EEFE;
   --color-success: #16A34A;
   --color-warning: #F59E0B;
   --color-navy: #0A1A2F;
-  --color-cta: #2563EB;
-  --color-cta-hover: #1E3A8A;
+  --color-cta: #1133FF;
+  --color-cta-hover: #0825B4;
   --color-gray-body: #6B7280;
 
   --color-text-secondary: #6B7280;
   --color-surface-elevated: #FFFFFF;
-  --color-accent-gold: #2563EB;
+  --color-accent-gold: #1133FF;
   /* Replacing gold with Blue/CTA as main accent */
-  --color-accent-gold-muted: rgba(37, 99, 235, 0.1);
+  --color-accent-gold-muted: rgba(17, 51, 255, 0.1);
 
   --font-primary: "Untitled Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: "Neue Haas Grotesk Display Pro", "Neue Haas Grotesk", "Inter", sans-serif;
@@ -181,14 +181,14 @@
     --secondary-foreground: #111827;
     --muted: #F8F9FB;
     --muted-foreground: #6B7280;
-    --accent: #2563EB;
+    --accent: #1133FF;
     --accent-foreground: #FFFFFF;
     --destructive: #ef4444;
     --destructive-foreground: #FFFFFF;
     --border: #E5E7EB;
     --input: #E5E7EB;
-    --ring: #2563EB;
-    --chart-1: #3b82f6;
+    --ring: #1133FF;
+    --chart-1: #1133FF;
     --chart-2: #22c55e;
     --chart-3: #eab308;
     --chart-4: #ef4444;
@@ -198,10 +198,10 @@
     --sidebar-foreground: #6B7280;
     --sidebar-primary: #0A1A2F;
     --sidebar-primary-foreground: #FFFFFF;
-    --sidebar-accent: #E8F1FF;
+    --sidebar-accent: #E8EEFE;
     --sidebar-accent-foreground: #0A1A2F;
     --sidebar-border: #E5E7EB;
-    --sidebar-ring: #2563EB;
+    --sidebar-ring: #1133FF;
   }
 }
 
@@ -257,14 +257,14 @@
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #0A1A2F 0%, #2563EB 50%, #0A1A2F 100%);
+  background: linear-gradient(135deg, #0A1A2F 0%, #1133FF 50%, #0A1A2F 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .gold-glow {
-  box-shadow: 0 0 40px rgba(37, 99, 235, 0.15);
+  box-shadow: 0 0 40px rgba(17, 51, 255, 0.15);
 }
 
 .card-hover {

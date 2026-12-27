@@ -74,13 +74,13 @@ export function SuccessContent({ uiStrings }: SuccessContentProps) {
         <div ref={containerRef} className="max-w-md w-full text-center">
             {loading ? (
                 <div className="flex flex-col items-center gap-4">
-                    <Loader2 className="w-12 h-12 text-[#2563EB] animate-spin" />
+                    <Loader2 className="w-12 h-12 text-[#1133FF] animate-spin" />
                     <p className="text-[#6B7280]">{processingText}</p>
                 </div>
             ) : (
                 <>
-                    <div ref={iconRef} className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-[#2563EB]/10 mb-6">
-                        <CheckCircle className="w-10 h-10 text-[#2563EB]" strokeWidth={1.5} />
+                    <div ref={iconRef} className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-[#1133FF]/10 mb-6">
+                        <CheckCircle className="w-10 h-10 text-[#1133FF]" strokeWidth={1.5} />
                     </div>
 
                     <h1 ref={titleRef} className="text-[32px] font-semibold text-[#111827] mb-4">
@@ -101,7 +101,7 @@ export function SuccessContent({ uiStrings }: SuccessContentProps) {
                     <div ref={buttonRef} className="flex flex-col sm:flex-row gap-3 justify-center">
                         <Link
                             href="/"
-                            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0A1A2F] text-white hover:bg-[#1E3A8A] h-11 px-6 text-sm font-medium transition"
+                            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0A1A2F] text-white hover:bg-[#0825B4] h-11 px-6 text-sm font-medium transition"
                         >
                             {returnHomeText}
                             <ArrowRight className="w-4 h-4" />
