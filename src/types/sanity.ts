@@ -147,8 +147,6 @@ export type PageSection =
 
 export interface SiteSettings {
     siteName?: string
-    logo?: SanityImage
-    logoText?: string
     navItems?: NavItem[]
     navCTA?: CTAButton
     mobileSecondaryLinks?: Link[]

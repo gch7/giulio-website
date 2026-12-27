@@ -7,7 +7,7 @@ interface OrganizationSchemaProps {
     baseUrl?: string
 }
 
-export function OrganizationSchema({ siteSettings, baseUrl = 'https://gammacapital.com' }: OrganizationSchemaProps) {
+export function OrganizationSchema({ siteSettings, baseUrl = 'https://gammacap.ch' }: OrganizationSchemaProps) {
     if (!siteSettings) return null
 
     const schema = {
@@ -15,6 +15,8 @@ export function OrganizationSchema({ siteSettings, baseUrl = 'https://gammacapit
         '@type': 'Organization',
         name: siteSettings.siteName || 'Gamma Capital',
         url: baseUrl,
+        // Il logo che Google mostra accanto al nome.
+        logo: 'https://www.gammacap.ch/logo-gamma-512.png',
         ...(siteSettings.contactEmail && { email: `mailto:${siteSettings.contactEmail}` }),
         ...(siteSettings.seoDescription && { description: siteSettings.seoDescription }),
         sameAs: siteSettings.socialLinks
@@ -37,7 +39,7 @@ interface WebPageSchemaProps {
     baseUrl?: string
 }
 
-export function WebPageSchema({ title, description, url, baseUrl = 'https://gammacapital.com' }: WebPageSchemaProps) {
+export function WebPageSchema({ title, description, url, baseUrl = 'https://gammacap.ch' }: WebPageSchemaProps) {
     const schema = {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
@@ -64,7 +66,7 @@ interface BreadcrumbSchemaProps {
     baseUrl?: string
 }
 
-export function BreadcrumbSchema({ items, baseUrl = 'https://gammacapital.com' }: BreadcrumbSchemaProps) {
+export function BreadcrumbSchema({ items, baseUrl = 'https://gammacap.ch' }: BreadcrumbSchemaProps) {
     if (!items || items.length === 0) return null
 
     const schema = {

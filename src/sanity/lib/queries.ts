@@ -69,7 +69,6 @@ const SEO_PROJECTION = `
 export const SITE_SETTINGS_QUERY = defineQuery(`
   *[_type == "siteSettings" && (language == $locale || !defined(language))][0] {
     "siteName": ${localized('siteName')},
-    "logoText": ${localized('logoText')},
     navItems[] {
       text,
       href,
@@ -87,12 +86,9 @@ export const SITE_SETTINGS_QUERY = defineQuery(`
     ${SEO_PROJECTION},
     "brand": *[_type == "brandSettings"][0] {
       siteName,
-      logo { ..., asset-> },
-      favicon { ..., asset-> },
       socialLinks[] { platform, url, iconName },
       contactEmail
     },
-    "logo": *[_type == "brandSettings"][0].logo { ..., asset-> },
     "socialLinks": *[_type == "brandSettings"][0].socialLinks[] { platform, url, iconName },
     "contactEmail": *[_type == "brandSettings"][0].contactEmail
   }

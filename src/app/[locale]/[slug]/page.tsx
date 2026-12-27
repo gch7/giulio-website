@@ -73,7 +73,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const description = page.seoDescription || siteSettings?.seoDescription || ''
     const ogImage = page.ogImage || siteSettings?.ogImage
     const ogImageUrl = ogImage ? getImageUrl(ogImage, { width: 1200 }) || '' : ''
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://gammacapital.com'
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://gammacap.ch'
 
     return {
         title,
