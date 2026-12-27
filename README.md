@@ -114,3 +114,13 @@ NEXT_PUBLIC_SITE_URL=https://gammacap.ch
 ## 📄 License
 Private - All Rights Reserved Gamma Capital.
 
+## Marchio
+
+Il logo è «L'Impronta» (27/12/2026). Il componente `src/components/brand/logo-gamma.tsx`, le icone e
+l'anteprima dei link nascono dal progetto `gammacap-logo` (`sorgenti/componente.py` e `sorgenti/web.py`):
+non ritoccarli a mano. Blu `#1133FF`, blu notte `#0A1A2F`.
+
+## Pubblicazione
+
+GitHub non fa partire Vercel da solo: dopo il push su `main` serve `vercel deploy --prod`.
+L'autore del commit deve essere l'indirizzo GitHub del titolare, altrimenti Vercel blocca la pubblicazione.
